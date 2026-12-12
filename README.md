@@ -64,18 +64,21 @@ Não sou programador de formação. Sou um **vibecoder**: uso inteligência arti
   <tr>
     <td width="33%" valign="top">
       <h3>🔌 Circuitos Eléctricos Básicos</h3>
-      <p>Circuitos de comando eléctrico explicados de forma simples, com quiz para testar conhecimentos.</p>
-      <a href="https://brevemito.github.io/circuitos-eletricos-basicos_GULMO_JAMAL/"><img src="https://img.shields.io/badge/Abrir%20site-1565C0?style=for-the-badge" alt="Abrir"/></a>
+      <p>Circuitos de comando e potência para motores: partida directa, com reversão, sequencial, estrela-triângulo e variadores de frequência, com quiz.</p>
+      <a href="https://circuitos.brevemito.com"><img src="https://img.shields.io/badge/Abrir%20site-1565C0?style=for-the-badge" alt="Abrir site"/></a>
+      <a href="https://github.com/brevemito/circuitos-eletricos-basicos_GULMO_JAMAL"><img src="https://img.shields.io/badge/Ver%20c%C3%B3digo-24292F?style=for-the-badge&logo=github" alt="Ver código"/></a>
     </td>
     <td width="33%" valign="top">
-      <h3>💼 Emprego Moz Robot</h3>
-      <p>Robô que reúne vagas de emprego e bolsas de estudo em Moçambique num só lugar.</p>
-      <a href="https://github.com/brevemito/emprego-moz-robot"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-24292F?style=for-the-badge&logo=github" alt="Ver"/></a>
+      <h3>💼 Vagas e Bolsas em Moçambique</h3>
+      <p>Robô que reúne, todos os dias, vagas de emprego e bolsas de estudo para moçambicanos num só lugar.</p>
+      <a href="https://vagas.brevemito.com"><img src="https://img.shields.io/badge/Abrir%20site-F9A825?style=for-the-badge" alt="Abrir site"/></a>
+      <a href="https://github.com/brevemito/emprego-moz-robot"><img src="https://img.shields.io/badge/Ver%20c%C3%B3digo-24292F?style=for-the-badge&logo=github" alt="Ver código"/></a>
     </td>
     <td width="33%" valign="top">
       <h3>📚 Leitura Paulatina</h3>
-      <p>Site de leitura pensado para ler com calma, ao próprio ritmo.</p>
-      <a href="https://brevemito.github.io/leitura-paulatina/"><img src="https://img.shields.io/badge/Abrir%20site-2E7D32?style=for-the-badge" alt="Abrir"/></a>
+      <p>Um trecho por dia: livros, perguntas e partidas de xadrez comentadas lance a lance.</p>
+      <a href="https://leitura.brevemito.com"><img src="https://img.shields.io/badge/Abrir%20site-2E7D32?style=for-the-badge" alt="Abrir site"/></a>
+      <a href="https://github.com/brevemito/leitura-paulatina"><img src="https://img.shields.io/badge/Ver%20c%C3%B3digo-24292F?style=for-the-badge&logo=github" alt="Ver código"/></a>
     </td>
   </tr>
 </table>
