@@ -20,7 +20,7 @@
 
 Sou **licenciado em Engenharia e Gestão de Energias Renováveis** pela Universidade Técnica de Moçambique e **Membro Estagiário da Ordem dos Engenheiros de Moçambique**.
 
-A minha base é o terreno: manutenção de sistemas eléctricos em **média tensão (11 kV)** e **baixa tensão (400/230 V)** no Aeroporto Internacional de Maputo, comandos eléctricos, partida de motores e sistemas fotovoltaicos. Como formador, acompanhei **cerca de 90 formandos** de Electricidade Instaladora no IFPELAC.
+A minha base é o terreno: manutenção de sistemas eléctricos em **média tensão (11 kV)** e **baixa tensão (400/230 V)**, comandos eléctricos, partida de motores e sistemas fotovoltaicos. Como formador, acompanhei **cerca de 90 formandos** de Electricidade Instaladora no IFPELAC.
 
 Não sou programador de formação. Sou um **vibecoder**: uso inteligência artificial para transformar conhecimento técnico em sites e ferramentas úteis, sobretudo para estudantes e profissionais moçambicanos.
 
